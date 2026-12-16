@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>0.7.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <!-- Provided by the server at runtime, so only compile against them. -->
+    <PackageReference Include="Jellyfin.Controller" Version="12.4.0" ExcludeAssets="runtime" />
+    <PackageReference Include="Jellyfin.Model" Version="12.4.0" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- test/Check.cs -->
+    <InternalsVisibleTo Include="Check" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Web/config.html" LogicalName="config.html" />
+    <EmbeddedResource Include="Web/locale.js" LogicalName="locale.js" />
+  </ItemGroup>
+
+</Project>

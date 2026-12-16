@@ -1,0 +1,12 @@
+[
+  {
+    "guid": "ba7cb3ac-7573-464f-9ece-656653257ac9",
+    "name": "Locale",
+    "description": "Shows titles, descriptions and posters in each user's own language, from one shared library.",
+    "overview": "One library, shown to every user in their own language",
+    "owner": "Artieficr",
+    "category": "Metadata",
+    "imageUrl": "https://raw.githubusercontent.com/Artieficr/jellyfin-locale/main/.github/assets/cover.webp",
+    "versions": []
+  }
+]

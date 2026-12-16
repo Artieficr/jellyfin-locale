@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Locale</title>
+</head>
+<body>
+    <div id="localeConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-select,emby-input,emby-checkbox">
+        <div data-role="content">
+            <div class="content-primary">
+                <h1>Locale</h1>
+                <p>The language each user sees titles and descriptions in. Users can also change their own in their display settings.</p>
+                <div class="localeUsers" style="max-width: 54em"></div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label>
+                        <input is="emby-checkbox" type="checkbox" class="localePosters" disabled />
+                        <span>Posters in each user's language</span>
+                    </label>
+                    <div class="fieldDescription checkboxFieldDescription">Downloads the main poster of movies, series, seasons and collections, and the wide picture with the title that Continue Watching shows, where TMDb has them in the language. Draws the library cards with the translated name. Backgrounds, logos and episode pictures stay the same. Takes about 200 KB per picture and language.</div>
+                    <div class="fieldDescription checkboxFieldDescription localePostersStatus" role="status"></div>
+                </div>
+                <div class="localeNames" style="max-width: 54em"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
