@@ -7,6 +7,15 @@
     "owner": "Artieficr",
     "category": "Metadata",
     "imageUrl": "https://raw.githubusercontent.com/Artieficr/jellyfin-locale/main/.github/assets/cover.webp",
-    "versions": []
+    "versions": [
+      {
+        "version": "0.7.0.0",
+        "changelog": "# First release\n\nOne Jellyfin 12.4 library, shown to every user in their own language. It works on the server, so apps need\nno support for it. So far it has been tested in the web client and on Android TV.\n\n- **Titles, descriptions and taglines** of movies, series, seasons, episodes and collections, from TMDB. No\n  API key needed.\n- **Genres and names of people**, from directors to guest stars.\n- **Posters** in the user's language, also the wide ones in Continue Watching (optional).\n- **Library names**, also on the library cards on the home page. You can type your own names for libraries,\n  collections and genres.\n- **Search and sorting** by the translated titles, in the language's own alphabet. In the web client, the\n  letters next to a list are the language's own too.\n- **Your library isn't changed:** no duplicate files or folders. Whatever has no translation is shown in the\n  library's language, and removing the plugin brings everything back as it was.\n\nInstall: Dashboard → Plugins → Repositories → add\n`https://raw.githubusercontent.com/Artieficr/jellyfin-locale/main/manifest.json`, then install\n**Locale** from the catalog and restart the server. Pick each user's language on the plugin's page.\n\nKnown limitations:\n\n- Items without a TMDB, IMDb or TVDB id aren't translated.\n- Studios, tags, names of roles and biographies stay in the library's language.\n- Only lists of movies, series and collections are sorted by the translated title.\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Artieficr/jellyfin-locale/releases/download/0.7.0/locale_0.7.0.zip",
+        "checksum": "13ea18c4cbe9c1561077d113a1726743",
+        "timestamp": "2026-12-16T06:52:40Z"
+      }
+    ]
   }
 ]
